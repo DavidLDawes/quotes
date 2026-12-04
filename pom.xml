@@ -21,7 +21,7 @@
 
     <properties>
         <hikaricp.version>2.4.6</hikaricp.version>
-        <assertj-core.version>3.5.2</assertj-core.version>
+        <assertj-core.version>3.27.7</assertj-core.version>
         <awaitility.version>1.7.0</awaitility.version>
         <commons-io.version>2.5</commons-io.version>
         <commons-lang.version>2.6</commons-lang.version>
